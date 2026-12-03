@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ShapeCalculateSystemComplete/ShapeCalculateSystemComplete.vcxproj" Id="bc7e8dd0-1601-4f99-b1f4-12ee5ded1c67" />
+</Solution>
